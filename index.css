@@ -1,0 +1,53 @@
+:root {
+  --pink-baby: #ffd6e8;
+  --pink-soft: #ffe8f2;
+  --pink-deep: #ff758f;
+  --red-accent: #e63956;
+  --lavender: #eadcf8;
+  --lavender-soft: #f5eeff;
+  --cream: #fff9f2;
+  --peach: #ffe5d4;
+  --white: #ffffff;
+  --ink: #4a2c3a;
+  --ink-soft: #754e60;
+  --shadow-soft: 0 18px 45px rgba(209, 107, 146, 0.16);
+  --shadow-card: 0 10px 28px rgba(176, 98, 134, 0.13);
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Quicksand', 'Segoe UI', system-ui, sans-serif;
+  --font-hand: 'Caveat', 'Dancing Script', cursive;
+  --font-script: 'Dancing Script', 'Caveat', cursive;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 12% 14%, rgba(255, 214, 232, 0.65), transparent 42%),
+    radial-gradient(circle at 88% 22%, rgba(234, 220, 248, 0.7), transparent 44%),
+    radial-gradient(circle at 20% 72%, rgba(255, 229, 212, 0.65), transparent 46%),
+    linear-gradient(180deg, #fff9f2 0%, #fff2f7 45%, #f7efff 78%, #fff7f0 100%);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
